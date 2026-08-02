@@ -1,0 +1,59 @@
+=================================================
+             MANUAL DE USUARIO
+      ProcAnomalo: ML.NET Process Monitor
+=================================================
+
+¡Bienvenido a ProcAnomalo!
+
+Esta aplicación es una herramienta de monitorización 
+avanzada de procesos para Windows. A diferencia del
+Administrador de Tareas tradicional, ProcAnomalo 
+utiliza Inteligencia Artificial (algoritmo de 
+Machine Learning PCA) para aprender el 
+comportamiento normal de tu computadora y detectar 
+anomalías en tiempo real.
+
+=================================================
+ FUNCIONES PRINCIPALES
+=================================================
+
+1. Monitorización en Tiempo Real:
+Muestra todos los procesos de Windows con sus 
+estadísticas actuales de CPU, Memoria RAM (MB), 
+Manejadores (Handles) e Hilos (Threads).
+
+2. Detección de Anomalías (ML.NET):
+Los procesos con comportamiento inusual (picos de 
+uso de CPU repentinos, fugas de memoria, o hilos 
+desproporcionados) se marcarán en color ROJO en 
+la tabla de forma automática.
+
+3. Ajuste de Umbral (Threshold):
+Usa el deslizador en la parte inferior de la 
+pantalla para ajustar la sensibilidad de la IA. 
+Si el modelo detecta demasiadas anomalías (falsos 
+positivos), aumenta el Threshold. Si quieres que 
+sea más estricto, disminúyelo.
+
+4. Creación Automática de Dataset:
+ProcAnomalo sigue recolectando métricas en la 
+bandeja del sistema, guardándolas en un historial 
+para conocer cada vez mejor a tu PC.
+
+5. Reentrenamiento Personalizado:
+Haz clic en "Reentrenar" para que el modelo lea tu 
+historial completo de procesos y se adapte 100% 
+al uso de TU computadora.
+
+=================================================
+ EJECUCIÓN EN SEGUNDO PLANO
+=================================================
+
+Al cerrar la ventana con la "X", el programa no se 
+cierra. Se oculta en el Área de Notificaciones 
+(junto al reloj de Windows). 
+- Doble clic en el ícono: Vuelve a abrir la ventana.
+- Clic derecho -> Salir completamente: Cierra el 
+programa por completo.
+
+¡Gracias por usar ProcAnomalo!

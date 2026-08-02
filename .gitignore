@@ -1,0 +1,9 @@
+bin/
+obj/
+publish/
+Installer/
+.vs/
+*.user
+*.zip
+*.onnx
+procanomalo_dataset.csv
